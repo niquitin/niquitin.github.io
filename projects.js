@@ -25,56 +25,56 @@ window.NIQUITIN_HUB_DATA = {
       category: 'media',
       categoryLabel: 'Nghe nhìn & Tiện ích',
       accent: 'teal',
-      name: 'MeloVault',
+      name: 'MeloVault Player',
       url: 'https://melovault.pages.dev/',
-      subtitle: 'Nhạc & video đa nguồn cho Điện thoại và Máy tính bảng Android',
+      subtitle: 'Trình phát Nhạc Hi-End, USB DAC & Rạp phim đa nguồn cho Điện thoại, Tablet và Màn hình Ô tô',
       statusBadge: 'Google Play Alpha',
       platformBadge: 'Android 8.0+',
-      fallbackVersion: 'v0.6.145',
-      fallbackUpdated: '26/11/2026',
+      fallbackVersion: 'v0.7.0',
+      fallbackUpdated: '01/12/2026',
       liveVersionEndpoint: 'https://melovault.pages.dev/update.json',
       liveVersionType: 'melovault',
       icon: 'assets/melovault/icon.svg',
       summary:
-        'Gom nhạc Lossless và video từ Telegram, Bộ sưu tập TikTok, Video Facebook cùng nhạc trên máy về một thư viện duy nhất — gạt Nhạc/Video liền mạch kiểu YouTube Music, tự đồng bộ giữa điện thoại và tablet.',
+        'Mở lên dùng ngay không bắt buộc đăng nhập: nghe nhạc Hi-End (SACD ISO, DSD, ALAC/FLAC 24-bit) xuất thẳng USB DAC Bit-Perfect kèm đồng hồ kim VU L/R, hoặc chuyển một chạm sang Rạp phim (LibVLC) xem mượt MKV/4K HEVC từ bộ nhớ máy, Google Drive 10.000+ bài, ổ mạng NAS SMB/WebDAV và đám mây cá nhân.',
       highlights: [
-        'Gạt Nhạc / Video tức thì',
-        'Telegram · TikTok · Facebook · Offline',
-        'Đồng bộ Điện thoại & Tablet',
-        '3 giao diện: Liquid Glass · Hoàng hôn · Tối giản'
+        'SACD ISO · DSD · Xuất thẳng USB DAC & Đồng hồ VU',
+        'Không gian Rạp phim 4K MKV/HEVC (LibVLC & Phụ đề rời)',
+        'Trên máy · Google Drive · NAS SMB/WebDAV · Telegram',
+        '1 Giao diện Thống nhất: Điện thoại · Tablet · Ô tô'
       ],
       keywords:
-        'melovault nhac video lossless flac wav mp3 telegram tiktok facebook eq loi nhac android tablet hai khung hoang hon liquid glass',
+        'melovault player nhac hi-end hi-res sacd iso dsd alac flac wav cue usb dac bit-perfect vu meter rap phim video mkv hevc libvlc phu de srt google drive nas smb webdav telegram tiktok facebook o to android tablet hai khung hoang hon liquid glass',
       screens: {
         phone: [
           {
             src: 'assets/melovault/phone-library.webp',
             width: 600,
             height: 1283,
-            caption: 'Thư viện đa nguồn · Giao diện Liquid Glass',
-            alt: 'Thư viện nhạc Lossless của MeloVault trên điện thoại ở giao diện Liquid Glass: tìm kiếm nhanh, lọc nguồn Telegram, Trên máy, TikTok và thanh phát kính mờ ở đáy'
+            caption: 'Thư viện Hi-End đa nguồn · Giao diện thống nhất',
+            alt: 'Thư viện nhạc Hi-End trên điện thoại Sony của MeloVault Player 0.7.0 với hàng AIFF, DSD, WAV, FLAC, tìm kiếm không dấu và lọc đa nguồn'
           },
           {
             src: 'assets/melovault/phone-player.webp',
             width: 600,
             height: 1283,
-            caption: 'Đang phát · Thanh gạt Nhạc / Video',
-            alt: 'Màn hình Đang phát của MeloVault trên điện thoại ở giao diện Hoàng hôn: thanh gạt Nhạc và Video kiểu YouTube Music, ảnh bìa lớn, Lời nhạc, EQ và Hẹn giờ'
+            caption: 'Studio Deck · Đồng hồ VU L/R nền đặc',
+            alt: 'Màn hình Đang phát của MeloVault Player 0.7.0 trên điện thoại Sony với mặt đồng hồ kim VU L/R nền đen đặc thẳng trục phát FLAC 24-bit / 96 kHz'
           }
         ],
         tablet: [
           {
             src: 'assets/melovault/tablet-split.webp',
             width: 1100,
-            height: 596,
-            caption: 'Bố cục Hai khung trên Máy tính bảng xoay ngang',
-            alt: 'Giao diện Hai khung trên máy tính bảng xoay ngang của MeloVault với khung Đang phát ở cột trái và danh sách nhạc Lossless FLAC ở cột phải'
+            height: 579,
+            caption: '2 cột ngang · Đồng hồ VU L/R & Hàng đợi Drive 500 bài',
+            alt: 'Giao diện thống nhất 2 cột ngang của MeloVault Player 0.7.0 với mặt đồng hồ kim VU L/R bên trái và Hàng đợi 500 bài Google Drive gọn sạch bên phải'
           }
         ]
       },
       actions: [
         {
-          label: 'Khám phá trang MeloVault',
+          label: 'Khám phá MeloVault Player',
           url: 'https://melovault.pages.dev/',
           variant: 'primary'
         },
@@ -95,7 +95,7 @@ window.NIQUITIN_HUB_DATA = {
         }
       ],
       disclaimer:
-        'Ứng dụng đang thử nghiệm kín trên Google Play (cần dùng chung 1 tài khoản Gmail cho Bước 1 & Bước 2). MeloVault là ứng dụng không chính thức, dùng Telegram API; không liên kết với Telegram, TikTok hay Facebook.'
+        'Đang thử nghiệm kín trên Google Play (dùng chung 1 tài khoản Gmail cho Bước 1 & Bước 2) · Mở app là dùng ngay không bắt buộc Telegram. MeloVault Player là ứng dụng độc lập, không liên kết với Telegram, Google, TikTok hay Meta.'
     },
     {
       id: 'vuabannhau',
