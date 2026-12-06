@@ -25,26 +25,26 @@ window.NIQUITIN_HUB_DATA = {
       category: 'media',
       categoryLabel: 'Nghe nhìn & Tiện ích',
       accent: 'teal',
-      name: 'MeloVault Player',
-      url: 'https://melovault.pages.dev/',
-      subtitle: 'Trình phát Nhạc Hi-End, USB DAC & Rạp phim đa nguồn cho Điện thoại, Tablet và Màn hình Ô tô',
+      name: 'NiQMelo Player',
+      url: 'https://niqmelo.pages.dev/',
+      subtitle: 'Trình phát Nhạc Hi-End, USB DAC & Rạp phim đa nguồn cho Điện thoại, Tablet và Màn hình ngang',
       statusBadge: 'Google Play Alpha',
       platformBadge: 'Android 8.0+',
-      fallbackVersion: 'v0.7.0',
-      fallbackUpdated: '01/12/2026',
-      liveVersionEndpoint: 'https://melovault.pages.dev/update.json',
+      fallbackVersion: 'v0.7.8',
+      fallbackUpdated: '06/12/2026',
+      liveVersionEndpoint: 'https://niqmelo.pages.dev/update.json',
       liveVersionType: 'melovault',
       icon: 'assets/melovault/icon.svg',
       summary:
-        'Mở lên dùng ngay không bắt buộc đăng nhập: nghe nhạc Hi-End (SACD ISO, DSD, ALAC/FLAC 24-bit) xuất thẳng USB DAC Bit-Perfect kèm đồng hồ kim VU L/R, hoặc chuyển một chạm sang Rạp phim (LibVLC) xem mượt MKV/4K HEVC từ bộ nhớ máy, Google Drive 10.000+ bài, ổ mạng NAS SMB/WebDAV và đám mây cá nhân.',
+        'Mở lên dùng ngay không bắt buộc đăng nhập: nghe nhạc Hi-End (SACD ISO, DSD, ALAC/FLAC 24-bit) xuất thẳng USB DAC Bit-Perfect kèm đồng hồ kim VU L/R, hoặc chuyển một chạm sang Rạp phim (LibVLC) xem mượt MKV/4K HEVC từ bộ nhớ thiết bị, Google Drive, OneDrive, Dropbox, pCloud, Jellyfin và ổ mạng NAS SMB/WebDAV.',
       highlights: [
         'SACD ISO · DSD · Xuất thẳng USB DAC & Đồng hồ VU',
         'Không gian Rạp phim 4K MKV/HEVC (LibVLC & Phụ đề rời)',
-        'Trên máy · Google Drive · NAS SMB/WebDAV · Telegram',
-        '1 Giao diện Thống nhất: Điện thoại · Tablet · Ô tô'
+        'Trên máy · Google Drive · OneDrive · NAS SMB/WebDAV · TV Cast',
+        '1 Giao diện Thống nhất: Điện thoại · Tablet · Màn hình lớn'
       ],
       keywords:
-        'melovault player nhac hi-end hi-res sacd iso dsd alac flac wav cue usb dac bit-perfect vu meter rap phim video mkv hevc libvlc phu de srt google drive nas smb webdav telegram tiktok facebook o to android tablet hai khung hoang hon liquid glass',
+        'niqmelo melovault player nhac hi-end hi-res sacd iso dsd alac flac wav cue usb dac bit-perfect vu meter rap phim video mkv hevc libvlc phu de srt google drive onedrive dropbox pcloud jellyfin nas smb webdav melocast meloagent telegram tiktok facebook android tablet hai khung hoang hon liquid glass',
       screens: {
         phone: [
           {
@@ -52,14 +52,14 @@ window.NIQUITIN_HUB_DATA = {
             width: 600,
             height: 1283,
             caption: 'Thư viện Hi-End đa nguồn · Giao diện thống nhất',
-            alt: 'Thư viện nhạc Hi-End trên điện thoại Sony của MeloVault Player 0.7.0 với hàng AIFF, DSD, WAV, FLAC, tìm kiếm không dấu và lọc đa nguồn'
+            alt: 'Thư viện nhạc Hi-End trên điện thoại Sony của NiQMelo Player với hàng AIFF, DSD, WAV, FLAC, tìm kiếm không dấu và lọc đa nguồn'
           },
           {
             src: 'assets/melovault/phone-player.webp',
             width: 600,
             height: 1283,
             caption: 'Studio Deck · Đồng hồ VU L/R nền đặc',
-            alt: 'Màn hình Đang phát của MeloVault Player 0.7.0 trên điện thoại Sony với mặt đồng hồ kim VU L/R nền đen đặc thẳng trục phát FLAC 24-bit / 96 kHz'
+            alt: 'Màn hình Đang phát của NiQMelo Player trên điện thoại Sony với mặt đồng hồ kim VU L/R nền đen đặc thẳng trục phát FLAC 24-bit / 96 kHz'
           }
         ],
         tablet: [
@@ -68,14 +68,14 @@ window.NIQUITIN_HUB_DATA = {
             width: 1100,
             height: 579,
             caption: '2 cột ngang · Đồng hồ VU L/R & Hàng đợi Drive 500 bài',
-            alt: 'Giao diện thống nhất 2 cột ngang của MeloVault Player 0.7.0 với mặt đồng hồ kim VU L/R bên trái và Hàng đợi 500 bài Google Drive gọn sạch bên phải'
+            alt: 'Giao diện thống nhất 2 cột ngang của NiQMelo Player với mặt đồng hồ kim VU L/R bên trái và Hàng đợi 500 bài Google Drive gọn sạch bên phải'
           }
         ]
       },
       actions: [
         {
-          label: 'Khám phá MeloVault Player',
-          url: 'https://melovault.pages.dev/',
+          label: 'Khám phá NiQMelo Player',
+          url: 'https://niqmelo.pages.dev/',
           variant: 'primary'
         },
         {
@@ -95,7 +95,7 @@ window.NIQUITIN_HUB_DATA = {
         }
       ],
       disclaimer:
-        'Đang thử nghiệm kín trên Google Play (dùng chung 1 tài khoản Gmail cho Bước 1 & Bước 2) · Mở app là dùng ngay không bắt buộc Telegram. MeloVault Player là ứng dụng độc lập, không liên kết với Telegram, Google, TikTok hay Meta.'
+        'Đang thử nghiệm kín trên Google Play (dùng chung 1 tài khoản Gmail cho Bước 1 & Bước 2) · Mở app là dùng ngay không bắt buộc Telegram. NiQMelo Player (tên mới của MeloVault Player) là ứng dụng độc lập, không liên kết với Telegram, Google, TikTok hay Meta.'
     },
     {
       id: 'vuabannhau',
