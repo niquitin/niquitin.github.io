@@ -103,6 +103,20 @@
   --stage-pill-border: rgba(167, 139, 250, 0.35);
 }
 
+.project-card[data-accent="keyboard"] {
+  --card-accent: #2563eb;
+  --card-accent-hover: #1d4ed8;
+  --card-accent-soft: #e8f0fe;
+  --card-accent-ink: #1e40af;
+  --card-btn-text: #ffffff;
+  --card-border-accent: rgba(37, 99, 235, 0.25);
+  --stage-bg: linear-gradient(155deg, #e8f0fe 0%, #ede9fe 100%);
+  --stage-text: #0f172a;
+  --stage-muted: #334155;
+  --stage-pill-bg: rgba(255, 255, 255, 0.86);
+  --stage-pill-border: rgba(15, 23, 42, 0.12);
+}
+
 @media (prefers-color-scheme: dark) {
   :root[data-theme="auto"] .project-card[data-accent="teal"],
   :root:not([data-theme]) .project-card[data-accent="teal"] {
@@ -127,6 +141,20 @@
     --card-btn-text: #160936;
     --card-border-accent: rgba(167, 139, 250, 0.34);
   }
+  :root[data-theme="auto"] .project-card[data-accent="keyboard"],
+  :root:not([data-theme]) .project-card[data-accent="keyboard"] {
+    --card-accent: #60a5fa;
+    --card-accent-hover: #93c5fd;
+    --card-accent-soft: rgba(59, 130, 246, 0.16);
+    --card-accent-ink: #bfdbfe;
+    --card-btn-text: #06142e;
+    --card-border-accent: rgba(96, 165, 250, 0.32);
+    --stage-bg: linear-gradient(155deg, #0d1b34 0%, #151130 100%);
+    --stage-text: #f1f5f9;
+    --stage-muted: #cbd5e1;
+    --stage-pill-bg: rgba(15, 23, 42, 0.8);
+    --stage-pill-border: rgba(148, 163, 184, 0.26);
+  }
 }
 
 :root[data-theme="dark"] .project-card[data-accent="teal"] {
@@ -150,6 +178,20 @@
   --card-accent-ink: #ddd6fe;
   --card-btn-text: #160936;
   --card-border-accent: rgba(167, 139, 250, 0.34);
+}
+
+:root[data-theme="dark"] .project-card[data-accent="keyboard"] {
+  --card-accent: #60a5fa;
+  --card-accent-hover: #93c5fd;
+  --card-accent-soft: rgba(59, 130, 246, 0.16);
+  --card-accent-ink: #bfdbfe;
+  --card-btn-text: #06142e;
+  --card-border-accent: rgba(96, 165, 250, 0.32);
+  --stage-bg: linear-gradient(155deg, #0d1b34 0%, #151130 100%);
+  --stage-text: #f1f5f9;
+  --stage-muted: #cbd5e1;
+  --stage-pill-bg: rgba(15, 23, 42, 0.8);
+  --stage-pill-border: rgba(148, 163, 184, 0.26);
 }
 
 *, *::before, *::after {

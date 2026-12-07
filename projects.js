@@ -17,6 +17,7 @@ window.NIQUITIN_HUB_DATA = {
   categories: [
     { id: 'all', label: 'Tất cả ứng dụng' },
     { id: 'media', label: 'Nghe nhìn & Tiện ích' },
+    { id: 'tools', label: 'Công cụ & Nhập liệu' },
     { id: 'party', label: 'Trò chơi & Tiệc tùng' }
   ],
   projects: [
@@ -163,6 +164,73 @@ window.NIQUITIN_HUB_DATA = {
       ],
       disclaimer:
         'Chỉ dành cho người từ 18 tuổi trở lên. Không ép uống; hỗ trợ đầy đủ chế độ đồ uống không cồn để mọi người cùng vui lành mạnh.'
+    },
+    {
+      id: 'niqkey',
+      category: 'tools',
+      categoryLabel: 'Công cụ & Nhập liệu',
+      accent: 'keyboard',
+      name: 'NiQ KeyBoard',
+      url: 'https://niqkey.pages.dev/',
+      subtitle: 'Bàn phím Việt–Anh–Trung, Trợ lý hội thoại 2 chiều đa mô hình AI & Bàn phím số thông minh cho Android',
+      statusBadge: 'Bản chính thức',
+      platformBadge: 'Android 8.0+',
+      fallbackVersion: 'v2.4.0',
+      fallbackUpdated: '07/12/2026',
+      liveVersionEndpoint: 'https://niqkey.pages.dev/android-latest.json',
+      liveVersionType: 'niqkey',
+      icon: 'assets/niqkey/icon.svg',
+      summary:
+        'Bộ gõ 100% bảng vần Telex chống biến dạng từ tiếng Anh, tự tách dính phím Cách, tích hợp gõ Tiếng Trung (Pinyin, Jianpin, Viết tay chữ Hán kèm nghĩa Việt), Trợ lý hội thoại 2 chiều kết nối đa mô hình AI (Gemini, Claude, OpenAI, OpenRouter, DeepSeek), nhập giọng nói AI có bộ đệm ngoại tuyến, bàn phím số tự nhận diện và bàn phím tách đôi màn hình ngang.',
+      highlights: [
+        '100% Telex · Bảo vệ tiếng Anh & Tự tách dính phím Cách',
+        'Tiếng Trung Pinyin · Viết tay chữ Hán kèm nghĩa Việt',
+        'Trợ lý hội thoại 2 chiều & Nhập giọng nói AI bền bỉ',
+        'Bàn phím số tự nhận diện · Bàn phím tách đôi · 6 chủ đề'
+      ],
+      keywords:
+        'niqkey niq keyboard ban phim go tieng viet telex tieng anh tieng trung pinyin jianpin viet tay chu han tro ly ai hoi thoai 2 chieu gemini claude openai openrouter deepseek giong noi voice ban phim so pin otp tach doi split keyboard android dong bo dam may',
+      screens: {
+        phone: [
+          {
+            src: 'assets/niqkey/phone-keyboard.webp',
+            width: 600,
+            height: 1400,
+            caption: 'Bàn phím Việt–Anh–Trung & Thanh đỉnh động',
+            alt: 'Bàn phím NiQ KeyBoard v2.4.0 chế độ tối trên điện thoại với hàng số, ký hiệu vuốt xuống và thanh đỉnh động'
+          },
+          {
+            src: 'assets/niqkey/phone-themes.webp',
+            width: 600,
+            height: 1400,
+            caption: '6 chủ đề giao diện & Gọn tay 1 chạm',
+            alt: 'Màn hình Giao diện của NiQ KeyBoard hiển thị 6 chủ đề màu sắc áp dụng tức thì và nút Gọn tay 1 chạm'
+          }
+        ],
+        tablet: [
+          {
+            src: 'assets/niqkey/tablet-split.webp',
+            width: 1100,
+            height: 619,
+            caption: 'Bàn phím tách đôi trên Máy tính bảng & Màn hình ngang',
+            alt: 'Bàn phím tách đôi NiQ KeyBoard v2.4.0 trên máy tính bảng màn hình ngang với hai phím Cách tiện thao tác hai ngón cái'
+          }
+        ]
+      },
+      actions: [
+        {
+          label: 'Khám phá NiQ KeyBoard',
+          url: 'https://niqkey.pages.dev/',
+          variant: 'primary'
+        },
+        {
+          label: 'Trang cài cho Android',
+          url: 'https://niqkey.pages.dev/android.html',
+          variant: 'secondary'
+        }
+      ],
+      disclaimer:
+        'Ứng dụng độc lập, không quảng cáo, không theo dõi. Các tính năng trợ lý AI chỉ hoạt động khi người dùng tự thêm khóa API cá nhân; toàn bộ chức năng gõ Việt–Anh–Trung, bàn phím số và gõ tắt chạy hoàn toàn ngoại tuyến.'
     }
   ]
 };

@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f6f8fb" id="meta-theme-color">
-  <meta name="description" content="NiQuitin Hub — Cổng tổng hợp các ứng dụng và dự án thực tế phát triển bởi Nguyễn Dũng: NiQMelo Player (Nhạc Hi-End, USB DAC &amp; Rạp phim đa nguồn) và Vua Bàn Nhậu (bộ 10 mini-game tiệc tùng).">
+  <meta name="description" content="NiQuitin Hub — Cổng tổng hợp các ứng dụng và dự án thực tế phát triển bởi Nguyễn Dũng: NiQMelo Player (Nhạc Hi-End, USB DAC &amp; Rạp phim đa nguồn), Vua Bàn Nhậu (bộ 10 mini-game tiệc tùng) và NiQ KeyBoard (Bàn phím Việt–Anh–Trung &amp; Trợ lý AI).">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="vi_VN">
   <meta property="og:title" content="NiQuitin Hub — Kho ứng dụng phát triển bởi Nguyễn Dũng">
-  <meta property="og:description" content="Một địa chỉ chung để nhận biết, xem ảnh giao diện thật và truy cập đúng trang chính thức của NiQMelo Player, Vua Bàn Nhậu cùng các dự án mới.">
+  <meta property="og:description" content="Một địa chỉ chung để nhận biết, xem ảnh giao diện thật và truy cập đúng trang chính thức của NiQMelo Player, Vua Bàn Nhậu, NiQ KeyBoard cùng các dự án mới.">
   <title>NiQuitin Hub — Kho ứng dụng &amp; dự án số · Phát triển bởi Nguyễn Dũng</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,9 +23,9 @@
       }
     } catch (e) {}
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261206-niqmelo">
-  <script src="projects.js?v=20261206-niqmelo" defer></script>
-  <script src="main.js?v=20261206-niqmelo" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261207-niqkey">
+  <script src="projects.js?v=20261207-niqkey" defer></script>
+  <script src="main.js?v=20261207-niqkey" defer></script>
 </head>
 <body id="dau-trang">
   <a class="skip-link" href="#ung-dung">Đến danh sách ứng dụng</a>
@@ -101,8 +101,8 @@
         <aside class="hero-bento" aria-label="Tổng quan hệ sinh thái">
           <div class="bento-stat bento-stat-accent">
             <span class="bento-kicker">Sản phẩm đang phục vụ</span>
-            <strong class="bento-value" id="stat-project-count">02</strong>
-            <span class="bento-note">NiQMelo Player &amp; Vua Bàn Nhậu đã sẵn sàng trải nghiệm</span>
+            <strong class="bento-value" id="stat-project-count">03</strong>
+            <span class="bento-note">NiQMelo Player, Vua Bàn Nhậu &amp; NiQ KeyBoard đã sẵn sàng trải nghiệm</span>
           </div>
           <div class="bento-stat">
             <span class="bento-kicker">Đa nền tảng</span>
@@ -130,8 +130,9 @@
 
         <div class="catalog-toolbar">
           <div class="filter-group" id="filter-group" role="group" aria-label="Lọc ứng dụng theo nhóm">
-            <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">Tất cả <span class="chip-count">2</span></button>
+            <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">Tất cả <span class="chip-count">3</span></button>
             <button type="button" class="filter-chip" data-filter="media" aria-pressed="false">Nghe nhìn &amp; Tiện ích <span class="chip-count">1</span></button>
+            <button type="button" class="filter-chip" data-filter="tools" aria-pressed="false">Công cụ &amp; Nhập liệu <span class="chip-count">1</span></button>
             <button type="button" class="filter-chip" data-filter="party" aria-pressed="false">Trò chơi &amp; Tiệc tùng <span class="chip-count">1</span></button>
           </div>
 
@@ -145,7 +146,7 @@
           </div>
         </div>
 
-        <p id="filter-status" class="filter-status" role="status" aria-live="polite">Đang hiển thị 2 ứng dụng.</p>
+        <p id="filter-status" class="filter-status" role="status" aria-live="polite">Đang hiển thị 3 ứng dụng.</p>
 
         <div class="project-list" id="project-list">
           <!-- Thẻ 1: NiQMelo Player -->
@@ -359,11 +360,113 @@
               </div>
             </div>
           </article>
+
+          <!-- Thẻ 3: NiQ KeyBoard -->
+          <article class="project-card" data-project-id="niqkey" data-category="tools" data-accent="keyboard" data-keywords="niqkey niq keyboard ban phim go tieng viet telex tieng anh tieng trung pinyin jianpin viet tay chu han tro ly ai hoi thoai 2 chieu gemini claude openai openrouter deepseek giong noi voice ban phim so pin otp tach doi split keyboard android dong bo dam may">
+            <div class="project-info">
+              <div class="project-head">
+                <a class="app-icon-link" href="https://niqkey.pages.dev/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                  <img class="app-icon" src="assets/niqkey/icon.svg" alt="Biểu tượng NiQ KeyBoard" width="64" height="64">
+                </a>
+                <div class="project-titles">
+                  <div class="badge-row">
+                    <span class="badge-status">Bản chính thức</span>
+                    <span class="badge-version" data-version-badge>v2.4.0</span>
+                    <span class="badge-meta">Cập nhật <span data-updated-date>07/12/2026</span></span>
+                  </div>
+                  <h3><a class="project-title-link" href="https://niqkey.pages.dev/" target="_blank" rel="noopener noreferrer">NiQ KeyBoard</a></h3>
+                  <p class="project-subtitle">Bàn phím Việt–Anh–Trung, Trợ lý hội thoại 2 chiều đa mô hình AI &amp; Bàn phím số thông minh cho Android</p>
+                </div>
+              </div>
+
+              <p class="project-summary">Bộ gõ 100% bảng vần Telex chống biến dạng từ tiếng Anh, tự tách dính phím Cách, tích hợp gõ Tiếng Trung (Pinyin, Jianpin, Viết tay chữ Hán kèm nghĩa Việt), Trợ lý hội thoại 2 chiều kết nối đa mô hình AI (Gemini, Claude, OpenAI, OpenRouter, DeepSeek), nhập giọng nói AI có bộ đệm ngoại tuyến, bàn phím số tự nhận diện và bàn phím tách đôi màn hình ngang.</p>
+
+              <ul class="highlight-list">
+                <li>
+                  <svg class="ui-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>100% Telex · Bảo vệ tiếng Anh &amp; Tự tách dính phím Cách</span>
+                </li>
+                <li>
+                  <svg class="ui-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>Tiếng Trung Pinyin · Viết tay chữ Hán kèm nghĩa Việt</span>
+                </li>
+                <li>
+                  <svg class="ui-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>Trợ lý hội thoại 2 chiều &amp; Nhập giọng nói AI bền bỉ</span>
+                </li>
+                <li>
+                  <svg class="ui-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>Bàn phím số tự nhận diện · Bàn phím tách đôi · 6 chủ đề</span>
+                </li>
+              </ul>
+
+              <div class="project-tags">
+                <span>Công cụ &amp; Nhập liệu</span>
+                <span>Android 8.0+</span>
+              </div>
+
+              <div class="action-grid">
+                <a class="btn btn-card-primary" href="https://niqkey.pages.dev/" target="_blank" rel="noopener noreferrer">
+                  <span>Khám phá NiQ KeyBoard</span>
+                  <svg class="ui-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+                <a class="btn btn-card-secondary" href="https://niqkey.pages.dev/android.html" target="_blank" rel="noopener noreferrer">
+                  <span>Trang cài cho Android</span>
+                  <svg class="ui-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+
+              <p class="project-disclaimer">Ứng dụng độc lập, không quảng cáo, không theo dõi. Các tính năng trợ lý AI chỉ hoạt động khi người dùng tự thêm khóa API cá nhân; toàn bộ chức năng gõ Việt–Anh–Trung, bàn phím số và gõ tắt chạy hoàn toàn ngoại tuyến.</p>
+            </div>
+
+            <div class="project-stage">
+              <div class="stage-bar">
+                <span class="stage-label">Ảnh thật trên thiết bị</span>
+                <div class="device-switch" role="group" aria-label="Chọn giao diện minh họa của NiQ KeyBoard">
+                  <button type="button" class="device-btn" data-device-target="phone" aria-pressed="true">
+                    <svg class="ui-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+                    <span>Điện thoại</span>
+                  </button>
+                  <button type="button" class="device-btn" data-device-target="tablet" aria-pressed="false">
+                    <svg class="ui-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M18 12h.01"/></svg>
+                    <span>Máy tính bảng</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="device-panel device-panel-phone" data-device-panel="phone">
+                <figure class="shot-card">
+                  <button type="button" class="shot-trigger" data-zoom-src="assets/niqkey/phone-keyboard.webp" data-zoom-caption="NiQ KeyBoard — Bàn phím Việt–Anh–Trung &amp; Thanh đỉnh động" aria-label="Phóng to ảnh Bàn phím NiQ KeyBoard trên điện thoại">
+                    <img src="assets/niqkey/phone-keyboard.webp" alt="Bàn phím NiQ KeyBoard v2.4.0 chế độ tối trên điện thoại với hàng số, ký hiệu vuốt xuống và thanh đỉnh động" width="600" height="1400" loading="lazy" decoding="async">
+                    <span class="zoom-badge" aria-hidden="true">Phóng to</span>
+                  </button>
+                  <figcaption>Bàn phím &amp; Thanh đỉnh động</figcaption>
+                </figure>
+                <figure class="shot-card">
+                  <button type="button" class="shot-trigger" data-zoom-src="assets/niqkey/phone-themes.webp" data-zoom-caption="NiQ KeyBoard — 6 chủ đề giao diện &amp; Gọn tay 1 chạm" aria-label="Phóng to ảnh 6 chủ đề giao diện NiQ KeyBoard trên điện thoại">
+                    <img src="assets/niqkey/phone-themes.webp" alt="Màn hình Giao diện của NiQ KeyBoard hiển thị 6 chủ đề màu sắc áp dụng tức thì và nút Gọn tay 1 chạm" width="600" height="1400" loading="lazy" decoding="async">
+                    <span class="zoom-badge" aria-hidden="true">Phóng to</span>
+                  </button>
+                  <figcaption>6 chủ đề &amp; Gọn tay 1 chạm</figcaption>
+                </figure>
+              </div>
+
+              <div class="device-panel device-panel-tablet" data-device-panel="tablet" hidden>
+                <figure class="shot-card shot-card-wide">
+                  <button type="button" class="shot-trigger" data-zoom-src="assets/niqkey/tablet-split.webp" data-zoom-caption="NiQ KeyBoard — Bàn phím tách đôi trên Máy tính bảng" aria-label="Phóng to ảnh Bàn phím tách đôi NiQ KeyBoard trên máy tính bảng">
+                    <img src="assets/niqkey/tablet-split.webp" alt="Bàn phím tách đôi NiQ KeyBoard v2.4.0 trên máy tính bảng màn hình ngang với hai phím Cách tiện thao tác hai ngón cái" width="1100" height="619" loading="lazy" decoding="async">
+                    <span class="zoom-badge" aria-hidden="true">Phóng to</span>
+                  </button>
+                  <figcaption>Bàn phím tách đôi trên Máy tính bảng</figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
         </div>
 
         <div id="empty-filter-state" class="empty-state" hidden>
           <h3>Không tìm thấy ứng dụng phù hợp</h3>
-          <p>Thử từ khóa ngắn hơn như <strong>nhạc</strong>, <strong>video</strong>, <strong>tiệc tùng</strong> hoặc bấm nút bên dưới để xem toàn bộ danh sách.</p>
+          <p>Thử từ khóa ngắn hơn như <strong>nhạc</strong>, <strong>bàn phím</strong>, <strong>tiệc tùng</strong> hoặc bấm nút bên dưới để xem toàn bộ danh sách.</p>
           <button type="button" id="reset-filters-btn" class="btn btn-primary">Hiện tất cả ứng dụng</button>
         </div>
 
@@ -409,7 +512,7 @@
             </span>
             <span class="guide-step">03 · Chính chủ &amp; Offline</span>
             <h3>Kiểm tra nguồn trước khi cài ngoài cửa hàng</h3>
-            <p>Trang Hub chỉ liên kết tới tên miền chính thức của dự án. Với bản cài Android của <strong>Vua Bàn Nhậu</strong>, hãy mở trang tải chính chủ để xem hướng dẫn cài đặt và đối chiếu mã kiểm tra toàn vẹn.</p>
+            <p>Trang Hub chỉ liên kết tới tên miền chính thức của dự án. Với bản cài Android của <strong>Vua Bàn Nhậu</strong> và <strong>NiQ KeyBoard</strong>, hãy mở trang tải chính chủ để xem hướng dẫn cài đặt và đối chiếu mã kiểm tra toàn vẹn.</p>
           </article>
         </div>
       </div>
@@ -438,6 +541,13 @@
             <a href="https://vuabannhau.pages.dev/android.html" target="_blank" rel="noopener noreferrer">Trang tải Android</a>
             <a href="https://vuabannhau.pages.dev/privacy.html" target="_blank" rel="noopener noreferrer">Quyền riêng tư</a>
             <a href="https://vuabannhau.pages.dev/terms.html" target="_blank" rel="noopener noreferrer">Điều khoản sử dụng</a>
+          </div>
+          <div class="footer-col">
+            <h4>NiQ KeyBoard</h4>
+            <a href="https://niqkey.pages.dev/" target="_blank" rel="noopener noreferrer">Trang chính thức</a>
+            <a href="https://niqkey.pages.dev/android.html" target="_blank" rel="noopener noreferrer">Trang tải Android</a>
+            <a href="https://niqkey.pages.dev/privacy.html" target="_blank" rel="noopener noreferrer">Quyền riêng tư</a>
+            <a href="https://niqkey.pages.dev/terms.html" target="_blank" rel="noopener noreferrer">Điều khoản sử dụng</a>
           </div>
           <div class="footer-col">
             <h4>Liên kết chung</h4>

@@ -511,6 +511,15 @@
               versionText = `v${cleaned}`;
             }
             updatedText = formatViDate(payload.publishedAt);
+          } else if (project.liveVersionType === 'niqkey') {
+            const rawVer = typeof payload.versionName === 'string'
+              ? payload.versionName
+              : (typeof payload.version === 'string' ? payload.version : '');
+            const cleaned = rawVer.trim();
+            if (/^\d+\.\d+\.\d+/.test(cleaned)) {
+              versionText = `v${cleaned}`;
+            }
+            updatedText = formatViDate(payload.releaseDate || payload.publishedAt);
           }
 
           const card = document.querySelector(`.project-card[data-project-id="${project.id}"]`);
