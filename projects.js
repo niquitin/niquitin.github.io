@@ -175,8 +175,8 @@ window.NIQUITIN_HUB_DATA = {
       subtitle: 'Bàn phím Việt–Anh–Trung, Trợ lý hội thoại 2 chiều đa mô hình AI & Bàn phím số thông minh cho Android',
       statusBadge: 'Bản chính thức',
       platformBadge: 'Android 8.0+',
-      fallbackVersion: 'v2.4.0',
-      fallbackUpdated: '07/12/2026',
+      fallbackVersion: 'v0.8.0',
+      fallbackUpdated: '08/12/2026',
       liveVersionEndpoint: 'https://niqkey.pages.dev/android-latest.json',
       liveVersionType: 'niqkey',
       icon: 'assets/niqkey/icon.svg',
@@ -196,8 +196,8 @@ window.NIQUITIN_HUB_DATA = {
             src: 'assets/niqkey/phone-keyboard.webp',
             width: 600,
             height: 1400,
-            caption: 'Bàn phím Việt–Anh–Trung & Thanh đỉnh động',
-            alt: 'Bàn phím NiQ KeyBoard v2.4.0 chế độ tối trên điện thoại với hàng số, ký hiệu vuốt xuống và thanh đỉnh động'
+            caption: 'Gõ chính xác & Êm tay · Dải tiện ích đáy',
+            alt: 'Bàn phím NiQ KeyBoard v0.8.0 chế độ tối trên điện thoại với chế độ Gõ chính xác & Êm tay kèm dải tiện ích hàng đáy'
           },
           {
             src: 'assets/niqkey/phone-themes.webp',
@@ -213,7 +213,7 @@ window.NIQUITIN_HUB_DATA = {
             width: 1100,
             height: 619,
             caption: 'Bàn phím tách đôi trên Máy tính bảng & Màn hình ngang',
-            alt: 'Bàn phím tách đôi NiQ KeyBoard v2.4.0 trên máy tính bảng màn hình ngang với hai phím Cách tiện thao tác hai ngón cái'
+            alt: 'Bàn phím tách đôi NiQ KeyBoard v0.8.0 trên máy tính bảng màn hình ngang với hai phím Cách tiện thao tác hai ngón cái'
           }
         ]
       },
