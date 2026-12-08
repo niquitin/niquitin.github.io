@@ -10,12 +10,24 @@
   <meta property="og:locale" content="vi_VN">
   <meta property="og:title" content="NiQuitin Hub — Kho ứng dụng phát triển bởi Nguyễn Dũng">
   <meta property="og:description" content="Một địa chỉ chung để nhận biết, xem ảnh giao diện thật và truy cập đúng trang chính thức của NiQMelo Player, Vua Bàn Nhậu, NiQ KeyBoard cùng các dự án mới.">
+  <meta property="og:url" content="https://niqhub.pages.dev/">
   <title>NiQuitin Hub — Kho ứng dụng &amp; dự án số · Phát triển bởi Nguyễn Dũng</title>
+  <link rel="canonical" href="https://niqhub.pages.dev/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
   <script>
+    try {
+      var h = location.hostname;
+      if (
+        location.protocol === 'https:' &&
+        !(h === 'niqhub.pages.dev' || h.endsWith('.niqhub.pages.dev')) &&
+        (location.pathname === '/' || location.pathname === '/index.html')
+      ) {
+        location.replace('https://niqhub.pages.dev/' + location.search + location.hash);
+      }
+    } catch (e) {}
     try {
       var saved = localStorage.getItem('nq_theme');
       if (saved === 'light' || saved === 'dark' || saved === 'auto') {
@@ -23,9 +35,9 @@
       }
     } catch (e) {}
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261208-niqkey08">
-  <script src="projects.js?v=20261208-niqkey08" defer></script>
-  <script src="main.js?v=20261208-niqkey08" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261208-niqhub">
+  <script src="projects.js?v=20261208-niqhub" defer></script>
+  <script src="main.js?v=20261208-niqhub" defer></script>
 </head>
 <body id="dau-trang">
   <a class="skip-link" href="#ung-dung">Đến danh sách ứng dụng</a>
@@ -560,7 +572,7 @@
 
       <div class="footer-bottom">
         <p>© 2026 NiQuitin Hub · Phát triển bởi Nguyễn Dũng</p>
-        <p>Giao diện tự thích ứng Sáng / Tối · Tối ưu cho Di động, Tablet &amp; Máy tính</p>
+        <p>Địa chỉ chính thức: https://niqhub.pages.dev/</p>
       </div>
     </div>
   </footer>
